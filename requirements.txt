@@ -1,7 +1,5 @@
-
-openai
+openai<1.0
 pyperclip
-logging
 pyautogui
 requests
-webbrowser
+google
